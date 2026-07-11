@@ -1,4 +1,4 @@
-<img src="icon.png" width="96" align="left" hspace="8" vspace="4" alt="Ledger Lens app icon">
+<img src="icon.png" width="50" align="left" hspace="8" vspace="4" alt="Ledger Lens app icon">
 
 # Ledger Lens
 
